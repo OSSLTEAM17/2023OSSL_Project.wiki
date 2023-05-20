@@ -2,5 +2,5 @@
   * 역할: 개발, 함수 제안, 깃허브 페이지 관리, wiki 작성 및 수정 담당
   * [박은주의 Github](https://github.com/ejPark43)   
 ## 박종혁 
- * 역할: 아이디어 제안, 개발, 전체적 코드 병합 담당, wiki 작성         
+ * 역할: 아이디어 제안 및 구체화, 개발, 전체적 코드 병합 담당, wiki 작성         
 * [박종혁의 Github](https://github.com/whdgurWld) 
