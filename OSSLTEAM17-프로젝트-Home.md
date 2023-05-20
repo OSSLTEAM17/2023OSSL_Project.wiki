@@ -1,9 +1,7 @@
-# OSSLTEAM17 프로젝트
 (이미지 삽입..)   
 
-
   
-## <목차> 
+## 📋 목차  
 ### [HOME](https://github.com/OSSLTEAM17/2023OSSL_Project/wiki/Home)   
 
 ## 1. 소개     
