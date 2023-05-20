@@ -10,8 +10,8 @@
  * [프로젝트 소개](https://github.com/OSSLTEAM17/2023OSSL_Project/wiki/프로젝트-소개)
 
 ## 2. 설명   
- * 프로그램 개요  
- * 기능 설명 & 캡처 이미지     
+ * [프로그램 개요](https://github.com/OSSLTEAM17/2023OSSL_Project/wiki/프로그램-개요) 
+ * 기능 상세 설명 & 캡처 이미지     
  
 ## 3. 개발 일지
  * 회의 날짜 및 내용요약   
