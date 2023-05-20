@@ -11,14 +11,13 @@
 
 ## 2. 설명   
  * [프로그램 개요](https://github.com/OSSLTEAM17/2023OSSL_Project/wiki/프로그램-개요) 
- * 기능 상세 설명 & 캡처 이미지     
+ * [기능 상세 설명 & 캡처 이미지](https://github.com/OSSLTEAM17/2023OSSL_Project/wiki/기능-상세-설명-&-캡처-이미지)     
  
 ## 3. 개발 일지
  * 회의 날짜 및 내용요약   
  * 프로젝트에서 각자 담당한 내용       
  * 사용한 도구    
 
-## 4. 프로젝트 참여자들   
- * 박은주   Github 주소 :    
- * 박종혁   Github 주소 :    
+## 4. 프로젝트 참여자  
+ * 역할 및 Github 주소   
 
