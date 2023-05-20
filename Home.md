@@ -7,7 +7,7 @@
 ### [HOME](https://github.com/OSSLTEAM17/2023OSSL_Project/wiki/Home)   
 
 ## 1. 소개     
- * 프로젝트 소개(주제 및 설명, 이미지 포함)
+ * [프로젝트 소개](https://github.com/OSSLTEAM17/2023OSSL_Project/wiki/프로젝트-소개)
 
 ## 2. 설명   
  * 프로그램 개요  
