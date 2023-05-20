@@ -19,5 +19,5 @@
  * 사용한 도구    
 
 ## 4. 프로젝트 참여자  
- * 역할 및 Github 주소   
+ * [역할 및 Github 주소](https://github.com/OSSLTEAM17/2023OSSL_Project/wiki/프로젝트-참여자들의-역할-및-Github-주소) 
 
