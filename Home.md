@@ -1,5 +1,6 @@
-(이미지 삽입..)   
-
+## OSSLTEAM17 
+<p align="center"><img src="https://avatars.githubusercontent.com/u/132666316?s=200&v=4" width="200" height="200"></img>
+<img src="https://avatars.githubusercontent.com/u/130718231?v=4" width="130" height="130"></img><img src="https://avatars.githubusercontent.com/u/73575138?v=4" width="130" height="130"></img></p>
   
 ## 📋 목차  
 ### [HOME](https://github.com/OSSLTEAM17/2023OSSL_Project/wiki/Home)   
